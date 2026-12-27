@@ -11,8 +11,8 @@ android {
         targetSdk 36
         applicationId "com.portgenix.lightwall"
         minSdk 24
-        versionCode 20261210
-        versionName "1.2.0"
+        versionCode 20261227
+        versionName "1.3.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
 

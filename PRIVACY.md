@@ -22,7 +22,7 @@ The app uses Android's VPN API to create a local interface. It does not connect 
 
 - Allowed apps bypass the interface and use your normal connection.
 - Traffic from blocked apps is dropped, except IPv4 DNS, NTP and mDNS packets, which are forwarded to their destination so that system services keep working.
-- By default, DNS queries from blocked apps go to your current network's DNS server. Under Settings > Rules you can choose Google Public DNS (`8.8.8.8`) or your own server instead. The operator of that server receives the queries, and its privacy policy applies.
+- By default, DNS queries from blocked apps go to your current network's DNS server. Under Settings > Firewall Rules you can choose Google Public DNS (`8.8.8.8`) or your own server instead. The operator of that server receives the queries, and its privacy policy applies.
 - Google Public DNS is also used if your network offers no IPv4 DNS server. Queries sent there are subject to Google's privacy policy.
 - When you view logs, the app may ask your network's DNS server for the host names of logged IP addresses.
 

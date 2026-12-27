@@ -31,7 +31,7 @@ Allowed apps are excluded from the VPN and use the normal connection. Blocked ap
 
 ### DNS for blocked apps
 
-Blocked apps can still look up names (see above). Choose who answers under Settings > Rules > DNS for blocked apps:
+Blocked apps can still look up names (see above). Choose who answers under Settings > Firewall Rules > DNS for blocked apps:
 
 - **Same as my network** (default): the DNS servers of the current Wi-Fi or mobile network. If the network offers no IPv4 server, Google Public DNS (`8.8.8.8`) is used.
 - **Google**: always `8.8.8.8`.

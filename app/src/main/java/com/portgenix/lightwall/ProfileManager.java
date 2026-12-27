@@ -94,6 +94,7 @@ public final class ProfileManager {
                     .putLong(PREF_ACTIVE_ID, fallback.id)
                     .putString(PREF_ACTIVE_NAME, fallback.name)
                     .commit();
+            applyRules(context);
             return fallback;
         }
 
@@ -107,6 +108,7 @@ public final class ProfileManager {
                 .putLong(PREF_ACTIVE_ID, profile.id)
                 .putString(PREF_ACTIVE_NAME, profile.name)
                 .commit();
+        applyRules(context); // same rules, but the running firewall records which profile it applied
         return profile;
     }
 
