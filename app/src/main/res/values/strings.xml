@@ -1,0 +1,571 @@
+<resources>
+    <string name="app_name">AFWall+ Lite</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="data">Data</string>
+    <string name="save">Save</string>
+    <string name="vpn">VPN</string>
+    <string name="lan">LAN</string>
+    <string name="roaming">Roaming</string>
+    <string name="roam">Roam</string>
+    <string name="app_icon">App Icon</string>
+    <string name="view_details">View Details</string>
+    
+    <!-- Toast messages -->
+    <string name="enabled_all_for">Enabled all for %s</string>
+    <string name="disabled_all_for">Disabled all for %s</string>
+    <string name="no_changes_to_save">No changes to save</string>
+    <string name="rules_applied">Rules applied</string>
+    <string name="rules_saved">Rules saved</string>
+    <string name="firewall_disabled">Firewall disabled</string>
+    <string name="firewall_enabled">Firewall enabled</string>
+    <string name="notification_permission_granted">Notification permission granted</string>
+    <string name="notification_permission_denied">Notification permission denied - notifications will not be shown</string>
+    <string name="help_about">Help &amp; About</string>
+    <string name="sorted_by">Sorted by: %s</string>
+    
+    <!-- Menu items -->
+    <string name="menu_search">Search</string>
+    <string name="menu_mode">Mode</string>
+    <string name="menu_sort">Sort</string>
+    <string name="menu_more">Menu</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_show_logs">Show Logs</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_exit">Exit</string>
+    <string name="disable_firewall">Disable Firewall</string>
+    <string name="enable_firewall">Enable Firewall</string>
+    <string name="mode_allowlist">Mode: Allowlist</string>
+    <string name="mode_denylist">Mode: Denylist</string>
+    <string name="search_apps">Search apps...</string>
+    
+    <!-- Sort types -->
+    <string name="sort_default">Default Sort</string>
+    <string name="sort_name">Name (A-Z)</string>
+    <string name="sort_last_updated">Last Updated</string>
+    <string name="sort_uid">UID</string>
+    
+    <!-- Filter options -->
+    <string name="filter_all">All</string>
+    <string name="filter_system">System</string>
+    <string name="filter_user">User</string>
+    
+    <!-- Mode dialog -->
+    <string name="mode_changed">Mode Changed: %s</string>
+    <string name="allowlist">Allowlist</string>
+    <string name="denylist">Denylist</string>
+    <string name="allowlist_explanation">Selected apps will be ALLOWED (all others blocked)</string>
+    <string name="denylist_explanation">Selected apps will be BLOCKED (all others allowed)</string>
+    <string name="mode_reapply_message">%s\n\nApply now keeps the checkboxes, so their meaning flips. Keep access inverts them so every app keeps the access it has now.</string>
+    <string name="apply_now">Apply Now</string>
+    <string name="later">Later</string>
+    <string name="apply_rules">Apply Rules</string>
+    
+    <!-- Theme dialog -->
+    <string name="select_theme">Select Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System Default</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- Preference titles and summaries -->
+    <string name="pref_theme_title">Theme</string>
+    <string name="pref_theme_dialog">Select Theme</string>
+    <string name="pref_show_uid_title">Show UID</string>
+    <string name="pref_show_uid_summary">Display app UID (User ID) along with app name</string>
+    <string name="pref_show_system_apps_title">Show System Apps</string>
+    <string name="pref_show_system_apps_summary">Display system applications in the main app list</string>
+    <string name="pref_show_filter_options_title">Show Filter Options</string>
+    <string name="pref_show_filter_options_summary">Display app filter bar (All/System/User)</string>
+    <string name="pref_enable_lan_title">Enable LAN/Ethernet Filtering</string>
+    <string name="pref_enable_lan_summary">Control access on local network and WiFi</string>
+    <string name="pref_enable_roaming_title">Enable Roaming Filtering</string>
+    <string name="pref_enable_roaming_summary">Block apps when roaming abroad</string>
+    
+    <!-- Preference header titles and summaries -->
+    <string name="pref_header_ui_title">User Interface</string>
+    <string name="pref_header_ui_summary">Theme, display options</string>
+    <string name="pref_header_rules_title">Firewall Rules</string>
+    <string name="pref_header_rules_summary">Network filtering options</string>
+    <string name="pref_header_notifications_title">Notifications</string>
+    <string name="pref_header_notifications_summary">Block and alert notifications</string>
+    <string name="pref_header_security_title">Security</string>
+    <string name="pref_header_security_summary">App lock and authentication</string>
+    <string name="pref_header_system_title">System</string>
+    <string name="pref_header_system_summary">Auto-start and system options</string>
+    
+    <!-- Settings and Dialogs -->
+    <string name="settings_title">Settings</string>
+    <string name="clear_logs_title">Clear Logs</string>
+    <string name="clear_logs_message">Are you sure you want to delete all firewall logs?</string>
+    <string name="clear">Clear</string>
+    
+    <!-- Notification Preferences -->
+    <string name="pref_notify_blocks_title">Block Notifications</string>
+    <string name="pref_notify_blocks_summary">Show blocked attempts and Review blocks in the firewall notification.</string>
+    <string name="pref_notify_alerts_title">Security Alerts</string>
+    <string name="pref_notify_alerts_summary">Show important security alerts and VPN status</string>
+    
+    <!-- System Preferences -->
+    <string name="pref_start_on_boot_title">Start on Boot</string>
+    <string name="pref_start_on_boot_summary">Start firewall protection when device starts</string>
+    
+    <!-- About Preferences -->
+    <string name="pref_about_app_title">AFWall+ Lite</string>
+    <string name="pref_about_app_summary">Non-root firewall for Android using VPN technology</string>
+    <string name="pref_version_title">Version</string>
+    
+    <!-- VPN Service Notifications -->
+    <string name="vpn_channel_name">AFWall+ Lite Service</string>
+    <string name="vpn_channel_description">Firewall protection is active</string>
+    <string name="vpn_notification_title">AFWall+ Lite Active</string>
+    <string name="vpn_notification_text">Protecting your device \u2014 Tap to manage</string>
+    <string name="vpn_notif_stats">Protected \u2014 %d connections blocked</string>
+    <string name="vpn_notification_stop">Stop</string>
+    <string name="vpn_session_name">AFWall VPN Firewall</string>
+    
+    <!-- Notification Channels -->
+    <string name="notif_channel_blocks_name">Connection Blocks</string>
+    <string name="notif_channel_blocks_description">Notifications when apps are blocked from accessing network</string>
+    <string name="notif_channel_alerts_name">Security Alerts</string>
+    <string name="notif_channel_alerts_description">Important security alerts and warnings</string>
+    <string name="notif_channel_service_name">Firewall Service</string>
+    <string name="notif_channel_service_description">Firewall protection is active</string>
+    
+    <!-- Notification Content -->
+    <string name="notif_connection_blocked_title">Connection Blocked</string>
+    <string name="notif_suspicious_activity_title">Suspicious Activity Detected</string>
+    <string name="notif_suspicious_activity_text">Suspicious activity detected:\n\nApp: %1$s\n%2$s</string>
+    <string name="notif_firewall_summary_title">Firewall Summary</string>
+    <string name="notif_block_count_summary">%d connections blocked</string>
+    <string name="notif_block_more">+%d more</string>
+    <string name="notif_block_summary_text">%1$d connections blocked in last %2$d minutes</string>
+    <string name="notif_action_allow">Allow %s</string>
+    <string name="notif_action_view_logs">View Logs</string>
+    <string name="notif_app_allowed">%s allowed on all networks</string>
+    <string name="notif_app_denied">%s blocked on all networks</string>
+
+    <!-- New App Installed -->
+    <string name="notif_new_app_title">New App Installed</string>
+    <string name="notif_new_app_text">%s was installed \u2014 allow network access?</string>
+    <string name="notif_new_app_detail">%1$s (%2$s) was just installed.\n\nChoose whether to allow or block its network access.</string>
+    <string name="notif_new_app_allow">Allow</string>
+    <string name="notif_new_app_deny">Block</string>
+    <string name="notif_firewall_active">Firewall Active</string>
+    <string name="notif_firewall_stopped">Firewall Stopped</string>
+    <string name="notif_firewall_active_text">Your device is now protected</string>
+    <string name="notif_firewall_stopped_text">Network filtering has stopped</string>
+    <string name="notif_firewall_setup_title">Firewall Requires Setup</string>
+    <string name="notif_firewall_setup_text">Tap to grant VPN permission and enable start on boot</string>
+    <string name="notif_firewall_setup_detailed">AFWall+ Lite needs VPN permission to start automatically on boot.\n\nPlease open the app and start the firewall once to grant permission.</string>
+    <string name="notif_firewall_failed_title">Firewall Failed to Start</string>
+    <string name="notif_firewall_failed_text">Tap to view details</string>
+    <string name="notif_firewall_failed_detailed">AFWall+ Lite failed to start.\n\nReason: %1$s\n\nPlease open the app to resolve the issue.</string>
+    
+    <!-- Network Status -->
+    <string name="network_mobile_data">Mobile Data</string>
+    <string name="network_mobile_roaming">Mobile Data (Roaming)</string>
+    <string name="network_no_connection">No Connection</string>
+    
+    <!-- Time/Date -->
+    <string name="time_just_now">Just now</string>
+    
+    <!-- Activity Titles -->
+    <string name="connection_details">Connection Details</string>
+
+    <!-- Status Bar -->
+    <string name="status_active">Active</string>
+    <string name="status_off">Firewall Off</string>
+    <string name="status_active_network">Active \u00B7 %s</string>
+    <string name="status_mode_allowlist">Allowlist</string>
+    <string name="status_mode_denylist">Denylist</string>
+
+    <!-- Unsaved Changes -->
+    <string name="unsaved_changes_title">Unsaved Changes</string>
+    <string name="unsaved_changes_message">You have %d unsaved rule changes. Discard them?</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep Editing</string>
+
+    <!-- Filter Counts -->
+    <string name="filter_all_count">All (%d)</string>
+    <string name="filter_system_count">System (%d)</string>
+    <string name="filter_user_count">User (%d)</string>
+
+    <!-- Long-press Context Menu -->
+    <string name="allow_all_networks">Allow on all networks</string>
+    <string name="block_all_networks">Block on all networks</string>
+    <string name="view_app_logs">View logs</string>
+    <string name="app_info">App info</string>
+
+    <!-- Confirmation Dialog -->
+    <string name="confirm_apply_title">Apply Rules?</string>
+    <string name="confirm_apply_message">Save changes for %d app(s) and apply firewall rules?</string>
+    <string name="apply">Apply</string>
+
+    <!-- Empty State -->
+    <string name="no_apps_found">No apps found</string>
+    <string name="no_apps_hint">Try a different filter or search term</string>
+    <string name="loading_apps">Loading apps…</string>
+    <string name="loading_apps_progress">Loading apps %1$d / %2$d</string>
+
+    <!-- Popup menu -->
+    <string name="select_column_action">Select action on column</string>
+    <string name="check_all">Check All</string>
+    <string name="uncheck_all">Uncheck All</string>
+
+    <!-- Log viewer -->
+    <string name="log_viewer_title">Firewall Logs</string>
+    <string name="stats_placeholder">Apps: 0 | Blocked: 0 | Data: 0 B</string>
+    <string name="stats_grouped_format">Apps: %1$d | Blocked: %2$d | Data: %3$s</string>
+    <string name="stats_detailed_format">Total: %1$d | Blocked: %2$d | Data: %3$s</string>
+    <string name="log_filter_time_any">Any time</string>
+    <string name="log_filter_last_hour">Last hour</string>
+    <string name="log_filter_last_day">Last 24 hours</string>
+    <string name="log_filter_last_week">Last 7 days</string>
+    <string name="log_filter_protocol_any">Any protocol</string>
+    <string name="log_filter_network_any">Any network</string>
+    <string name="log_empty_filtered">No logs match these filters</string>
+    <string name="log_empty_none">No blocked connections logged yet</string>
+    <string name="log_clear_filters">Clear filters</string>
+    <string name="profile_default_name">Default</string>
+    <string name="profiles_title">Profiles</string>
+    <string name="profiles_manage">Manage profiles</string>
+    <string name="profiles_manage_ellipsis">Manage profiles…</string>
+    <string name="pref_profiles_category">Profiles</string>
+    <string name="pref_profiles_enabled_title">Enable profiles</string>
+    <string name="pref_profiles_enabled_summary">Separate rule sets (e.g. Home, Work), switched from the main screen</string>
+    <string name="profiles_disable_title">Turn off profiles?</string>
+    <string name="profiles_disable_message">The firewall switches back to the %s profile and applies its rules. Your other profiles are kept.</string>
+    <string name="profiles_disable_confirm">Switch &amp; turn off</string>
+    <string name="profile_new">New profile</string>
+    <string name="profile_actions">Profile actions</string>
+    <string name="profile_name_hint">Name</string>
+    <string name="profile_start_from">Start from</string>
+    <string name="profile_start_copy">Copy of \"%s\"</string>
+    <string name="profile_start_empty">Empty (mode default for every app)</string>
+    <string name="profile_mode">Mode</string>
+    <string name="profile_create">Create</string>
+    <string name="profile_rename">Rename</string>
+    <string name="profile_duplicate">Duplicate</string>
+    <string name="profile_delete">Delete</string>
+    <string name="profile_copy_name">%s copy</string>
+    <string name="profile_delete_title">Delete %s?</string>
+    <string name="profile_delete_message">Its rules are removed.</string>
+    <string name="profile_delete_active_message">It is the active profile: the firewall switches to %s first. Its rules are removed.</string>
+    <string name="profile_details">%1$s · %2$d rules</string>
+    <string name="profile_details_active">%1$s · %2$d rules · Active</string>
+    <string name="profile_row_label">Profile: %s</string>
+    <string name="profile_menu_item">%1$s · %2$s</string>
+    <string name="profile_changed_edits_discarded">Profile changed. Unsaved edits were discarded.</string>
+    <string name="firewall_crash_loop_reason">The app crashed repeatedly. Open it to turn the firewall back on.</string>
+    <string name="profile_switched">Switched to %s</string>
+    <string name="profile_switch_unsaved_title">Unsaved changes</string>
+    <string name="profile_switch_unsaved_message">Apply your changes to %1$s before switching to %2$s?</string>
+    <string name="profile_switch_apply">Apply</string>
+    <string name="profile_switch_discard">Discard</string>
+    <string name="profile_name_empty">Enter a name</string>
+    <string name="profile_name_too_long">At most %d characters</string>
+    <string name="profile_name_taken">A profile with this name already exists</string>
+    <string name="pref_automation_category">Automation</string>
+    <string name="pref_automation_enabled_title">Allow Tasker automation</string>
+    <string name="pref_automation_enabled_summary">Tasker and compatible apps can turn the firewall on or off and switch profiles, using actions saved from this app</string>
+    <string name="pref_automation_reset_title">Reset automation key</string>
+    <string name="pref_automation_reset_summary">Saved Tasker actions stop working until you edit and save them again</string>
+    <string name="automation_reset_message">Every Tasker action saved so far will stop working until you open it in Tasker and save it again. Use this if you think the key has been exposed.</string>
+    <string name="automation_reset_confirm">Reset</string>
+    <string name="automation_reset_done">Automation key reset</string>
+    <string name="tasker_plugin_label">AFWall+ Lite</string>
+    <string name="tasker_edit_title">Firewall action</string>
+    <string name="tasker_action_profile">Switch profile</string>
+    <string name="tasker_profiles_off">Turn on profiles in Settings to switch profiles</string>
+    <string name="tasker_automation_off">Tasker automation is turned off. Allow it so this action can run.</string>
+    <string name="tasker_allow">Allow</string>
+    <string name="tasker_save">Save</string>
+    <string name="tasker_action_on">Turn firewall on</string>
+    <string name="tasker_action_off">Turn firewall off</string>
+    <string name="tasker_action_profile_named">Switch profile: %s</string>
+    <string name="tasker_start_blocked_title">Tasker: turn on the firewall</string>
+    <string name="tasker_start_blocked_text">Android blocked starting it in the background. Tap to turn it on.</string>
+    <string name="stats_title">Statistics</string>
+    <string name="menu_statistics">Statistics</string>
+    <string name="stats_blocked_attempts">Blocked attempts</string>
+    <string name="stats_today">Today</string>
+    <string name="stats_last_24_hours">Last 24 hours</string>
+    <string name="stats_last_7_days">Last 7 days</string>
+    <string name="stats_all_kept">All kept (%d days)</string>
+    <string name="stats_all_time">All time</string>
+    <string name="stats_top_apps">Top blocked apps · 7 days</string>
+    <string name="stats_by_network">By network · 7 days</string>
+    <string name="stats_by_protocol">By protocol · 7 days</string>
+    <string name="stats_none_in_period">Nothing blocked in this period</string>
+    <string name="stats_footnote">Counts are logged blocked attempts. Repeats to the same destination within 5 seconds count once, and history is limited by the log retention setting.</string>
+    <string name="stats_chart_description">%1$d blocked attempts, peak %2$d, over %3$d intervals</string>
+    <string name="no_logs_for_app">No logs found for this app</string>
+    <string name="menu_search_logs">Search</string>
+    <string name="menu_toggle_view">Toggle View</string>
+    <string name="menu_toggle_auto_refresh">Toggle Auto Refresh</string>
+    <string name="menu_export_logs">Export Logs</string>
+    <string name="menu_clear_all_logs">Clear All Logs</string>
+
+    <!-- Log item labels -->
+    <string name="label_network">Network</string>
+    <string name="label_protocol">Protocol</string>
+    <string name="label_destination">Destination</string>
+
+    <!-- Grouped log formats -->
+    <string name="blocked_count_format">%d blocked</string>
+    <string name="blocked_of_total_format">%1$d / %2$d blocked</string>
+    <string name="uid_label_format">UID: %d</string>
+    <string name="time_minutes_ago">%dm ago</string>
+    <string name="time_hours_ago">%dh ago</string>
+
+    <!-- Network types -->
+    <string name="network_wifi">WiFi</string>
+    <string name="network_vpn_external">VPN (External)</string>
+    <string name="network_ethernet_lan">Ethernet (LAN)</string>
+    <string name="network_suffix_lightwallvpn"> + AFWall+ Lite VPN</string>
+
+    <!-- Theme names -->
+    <string name="theme_name_light">Light</string>
+    <string name="theme_name_dark">Dark</string>
+    <string name="theme_name_system">System Default</string>
+
+    <!-- UID names for connection logger -->
+    <string name="uid_name_root">Root</string>
+    <string name="uid_name_system">System</string>
+    <string name="uid_name_system_format">System (UID %d)</string>
+    <string name="uid_name_unknown_format">Unknown (UID %d)</string>
+    <string name="uid_name_unknown_icmp">ICMP (app unknown)</string>
+    <string name="uid_name_unknown">Unknown</string>
+    <string name="protocol_unknown_format">Protocol %d</string>
+
+    <!-- Boot error -->
+    <string name="boot_start_failed_reason">Failed to start on boot: %s</string>
+
+    <!-- Content descriptions (accessibility) -->
+    <string name="cd_app_icon">App Icon</string>
+    <string name="cd_lan">LAN</string>
+    <string name="cd_wifi">WiFi</string>
+    <string name="cd_mobile_data">Mobile Data</string>
+    <string name="cd_roaming">Roaming</string>
+    <string name="cd_vpn">VPN</string>
+    <string name="cd_header_icon">Header Icon</string>
+    <string name="cd_navigate">Navigate</string>
+    <string name="cd_vpn_icon">VPN Icon</string>
+    <string name="cd_lan_icon">LAN Icon</string>
+    <string name="cd_roaming_icon">Roaming Icon</string>
+    <string name="cd_block_icon">Block Icon</string>
+    <string name="cd_alert_icon">Alert Icon</string>
+    <string name="cd_boot_icon">Boot Icon</string>
+    <string name="cd_display_icon">Display Icon</string>
+    <string name="cd_system_apps_icon">System Apps Icon</string>
+    <string name="column_header_app">App</string>
+
+    <!-- Old settings layout strings -->
+    <string name="settings_network_filter_title">Network Filter Options</string>
+    <string name="settings_network_filter_desc">Enable additional network type filters to control per-app connectivity</string>
+    <string name="settings_vpn_filtering">VPN Filtering</string>
+    <string name="settings_vpn_filtering_summary">Route specific apps through VPN</string>
+    <string name="settings_lan_filtering">LAN/Ethernet Filtering</string>
+    <string name="settings_lan_filtering_summary">Control access on local network</string>
+    <string name="settings_roaming_filtering">Roaming Filtering</string>
+    <string name="settings_roaming_filtering_summary">Block apps when roaming abroad</string>
+    <string name="settings_notification_title">Notification Settings</string>
+    <string name="settings_notification_desc">Configure notification preferences for firewall events</string>
+    <string name="settings_block_notifications">Block Notifications</string>
+    <string name="settings_block_notifications_summary">Show blocked attempts and Review blocks in the firewall notification.</string>
+    <string name="settings_security_alerts">Security Alerts</string>
+    <string name="settings_security_alerts_summary">Show important security alerts and VPN status</string>
+    <string name="settings_auto_start_title">Auto-Start</string>
+    <string name="settings_auto_start_desc">Automatically start firewall when device boots</string>
+    <string name="settings_start_on_boot">Start on Boot</string>
+    <string name="settings_start_on_boot_summary">Start firewall protection when device starts</string>
+    <string name="settings_display_title">Display Settings</string>
+    <string name="settings_display_desc">Customize how application information is displayed</string>
+    <string name="settings_show_uid">Show UID</string>
+    <string name="settings_show_uid_summary">Display app UID (User ID) along with app name</string>
+    <string name="settings_show_system_apps">Show System Apps</string>
+    <string name="settings_show_system_apps_summary">Display system applications in the main app list</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_description">AFWall+ Lite is a non-root firewall for Android that uses VPN technology to filter network traffic per-app and per-network-type.</string>
+
+    <!-- Old preferences.xml strings (categories) -->
+    <string name="pref_category_ui">User Interface</string>
+    <string name="pref_category_rules">Firewall Rules</string>
+    <string name="pref_category_notifications">Notifications</string>
+    <string name="pref_category_system">System</string>
+    <string name="pref_category_about">About</string>
+
+    <!-- Security / App Lock -->
+    <string name="pref_app_lock_title">App Lock</string>
+    <string name="pref_app_lock_summary">Require authentication to open AFWall+ Lite</string>
+    <string name="pref_app_lock_summary_biometric_and_credential">Uses fingerprint, face, or screen lock</string>
+    <string name="pref_app_lock_summary_biometric">Uses fingerprint or face recognition</string>
+    <string name="pref_app_lock_summary_credential">Uses screen lock (PIN, pattern, or password)</string>
+    <string name="pref_app_lock_summary_unavailable">No authentication method available</string>
+    <string name="pref_app_lock_no_hardware">This device does not support biometric authentication</string>
+    <string name="pref_app_lock_hw_unavailable">Biometric hardware is currently unavailable</string>
+    <string name="pref_app_lock_none_enrolled">No biometric or screen lock set up. Please configure one in device settings first.</string>
+    <string name="pref_app_lock_unavailable">Authentication is not available on this device</string>
+    <string name="biometric_prompt_title">Unlock AFWall+ Lite</string>
+    <string name="biometric_prompt_subtitle">Verify your identity to access firewall settings</string>
+    <string name="biometric_auth_error">Authentication error: %1$s</string>
+    <string name="app_locked">App Locked</string>
+    <string name="app_locked_message">Authentication is required to access AFWall+ Lite</string>
+    <string name="unlock">Unlock</string>
+
+    <!-- Rules backup -->
+    <string name="menu_export_rules">Export rules</string>
+    <string name="menu_import_rules">Import rules</string>
+    <string name="rules_export_done">Rules exported</string>
+    <string name="rules_export_failed">Could not export rules</string>
+    <string name="rules_import_invalid">Not a valid rules backup</string>
+    <string name="rules_import_title">Import rules</string>
+    <string name="rules_import_confirm">Replace all current rules and settings with the %1$d app rules in this backup?</string>
+    <string name="rules_import_confirm_profiles">Replace all current rules, profiles and settings with this backup (%1$d profiles)?</string>
+    <string name="rules_import_confirm_active">Replace the rules of the active profile (%1$s) with the %2$d app rules in this backup? Settings in the backup are applied too; other profiles are kept.</string>
+    <string name="rules_import_replace">Replace</string>
+    <string name="rules_import_done">Rules imported</string>
+
+    <!-- Log export -->
+    <string name="logs_export_done">Exported %1$d log entries</string>
+    <string name="logs_export_failed">Could not export logs</string>
+
+    <!-- DNS for blocked apps -->
+    <string name="pref_dns_title">DNS for blocked apps</string>
+    <string-array name="dns_mode_entries">
+        <item>Same as my network</item>
+        <item>Google (8.8.8.8)</item>
+        <item>Custom</item>
+    </string-array>
+    <string-array name="dns_mode_values" translatable="false">
+        <item>network</item>
+        <item>google</item>
+        <item>custom</item>
+    </string-array>
+    <string name="pref_dns_network_summary">Same as my network. Google (8.8.8.8) is used if the network has no IPv4 DNS server.</string>
+    <string name="pref_dns_custom_title">Custom DNS server</string>
+    <string name="pref_dns_custom_message">IPv4 address, for example 9.9.9.9. Only blocked apps use it; allowed apps keep using your network\'s DNS.</string>
+    <string name="pref_dns_custom_unset">Not set: using your network\'s DNS</string>
+    <string name="pref_dns_custom_invalid">Enter a valid IPv4 address, such as 9.9.9.9</string>
+    <!-- Log retention -->
+    <string name="pref_log_retention_title">Keep logs for</string>
+    <string-array name="log_retention_entries">
+        <item>1 day</item>
+        <item>3 days</item>
+        <item>7 days</item>
+        <item>30 days</item>
+        <item>Forever</item>
+    </string-array>
+    <string-array name="log_retention_values" translatable="false">
+        <item>1</item>
+        <item>3</item>
+        <item>7</item>
+        <item>30</item>
+        <item>0</item>
+    </string-array>
+
+    <!-- Quick Settings tile -->
+    <string name="tile_label">Firewall</string>
+    <string name="tile_needs_setup">Open the app once to allow the VPN</string>
+
+    <!-- Help -->
+    <string name="help_title">How the firewall works</string>
+    <string name="help_text"><![CDATA[<b>No root needed.</b> The firewall uses Android\'s VPN feature: allowed apps keep using your normal connection, blocked apps are routed into a local VPN that drops their traffic. Nothing is sent to a remote server.<br><br><b>Allowlist mode</b> (default): only checked apps get network access. New apps are blocked until you allow them.<br><br><b>Denylist mode</b>: every app gets network access except the checked ones.<br><br><b>Columns</b>: Wi-Fi, mobile data, roaming, LAN and VPN. Rules follow the network you are on and are re-applied automatically when it changes.<br><br><b>Limits</b>: Android allows only one VPN at a time, so another VPN app turns the firewall off. Rules are per app; blocking by port or domain is not possible without root. System DNS, time sync and mDNS are always let through so the system keeps working. You can choose the DNS server for blocked apps in Settings, under Rules.<br><br><b>Tips</b>: tap Apply after changing checkboxes. Add the Firewall tile to Quick Settings to toggle it quickly, and export your rules before switching phones.]]></string>
+    <!-- Bulk selection -->
+    <string name="bulk_selected_count">%1$d selected</string>
+    <string name="bulk_select_all">Select all</string>
+    <string name="bulk_details">More for this app…</string>
+
+    <!-- Mode switch (LW-014) -->
+    <string name="mode_keep_access">Keep access</string>
+
+    <!-- Widget -->
+    <string name="widget_description">Turn the firewall on or off</string>
+    <string name="temporary_access">Temporary access</string>
+    <string name="temporary_start">Start the firewall first</string>
+    <string name="temporary_title">%1$s · All networks and profiles</string>
+    <string name="temporary_allow">Allow temporarily</string>
+    <string name="temporary_block">Block temporarily</string>
+    <string name="temporary_end">Restore saved rules</string>
+    <string name="temporary_end_all">End all timers (%1$d)</string>
+    <string name="temporary_status">%1$s · %2$s</string>
+    <string name="temporary_remaining">%1$d min left</string>
+    <string name="temporary_allowed">Allowed</string>
+    <string name="temporary_blocked">Blocked</string>
+    <string-array name="temporary_durations">
+        <item>1 minute</item>
+        <item>5 minutes</item>
+        <item>15 minutes</item>
+        <item>1 hour</item>
+        <item>Until screen turns off</item>
+        <item>Until network type changes</item>
+    </string-array>
+    <string name="block_card_title">%1$s blocked</string>
+    <string name="block_card_summary">Blocked attempts · %1$d · %2$s · %3$s</string>
+    <string name="block_five">Allow 5 min</string>
+    <string name="block_allow_all">Allow always</string>
+    <string name="block_mute">Mute</string>
+    <string name="block_mute_app">Mute blocked connection alerts</string>
+    <string name="block_unmute_app">Unmute blocked connection alerts</string>
+    <string name="block_individual">Individual app alerts</string>
+    <string name="block_individual_summary">Also show silent alerts for each app. Swipe one away to silence it for a minute.</string>
+    <string name="block_review">Review blocks</string>
+    <string name="block_overview">%1$s · %2$d blocked</string>
+    <string name="block_paused">Alerts paused · Firewall active</string>
+    <string name="block_pause">Pause alerts 1h</string>
+    <string name="block_resume">Resume alerts</string>
+    <string name="block_empty">No blocked apps to review. Check the logs for past attempts.</string>
+    <string name="block_row">%1$s · %2$d blocked</string>
+    <string name="block_allow_networks">Allow always on all networks in this profile</string>
+    <string name="health_title">Firewall health</string>
+    <string name="health_active">Firewall active</string>
+    <string name="health_off">Firewall off</string>
+    <string name="health_interrupted">Firewall interrupted</string>
+    <string name="health_starting">Starting firewall…</string>
+    <string name="health_check">Check protection</string>
+    <string name="health_off_hint">To start filtering, open the main menu and choose Enable Firewall.</string>
+    <string name="health_interrupted_hint">The firewall stopped unexpectedly. Return to the app list to retry recovery.</string>
+    <string name="health_check_hint">Review the VPN interface, permission and applied rules below.</string>
+    <string name="health_today">Blocked today · %1$d</string>
+    <string name="health_allowed">Allowed</string>
+    <string name="health_blocked">Blocked</string>
+    <string name="health_temporary">Temporary</string>
+    <string name="health_counts">App access</string>
+    <string name="health_counts_note">Apps with internet permission, excluding this firewall. Shared UIDs count once. Temporary rules are included in the totals.</string>
+    <string name="health_vpn">VPN interface</string>
+    <string name="health_routes">IPv4 and IPv6 routes</string>
+    <string name="health_permission">VPN permission</string>
+    <string name="health_rules">Firewall rules</string>
+    <string name="health_reader">Packet reader</string>
+    <string name="health_recovery">Crash recovery</string>
+    <string name="health_battery">Battery optimization</string>
+    <string name="health_checks">Protection checks</string>
+    <string name="health_system">Android settings</string>
+    <string name="health_run">Run diagnostics</string>
+    <string name="health_battery_link">Battery settings</string>
+    <string name="health_connected">Open</string>
+    <string name="health_closed">Closed</string>
+    <string name="health_configured">Configured</string>
+    <string name="health_granted">Granted</string>
+    <string name="health_needed">Required</string>
+    <string name="health_applied">Applied</string>
+    <string name="health_failed">Update failed or incomplete</string>
+    <string name="health_mismatch">Network or profile changed</string>
+    <string name="health_running">Running</string>
+    <string name="health_stopped">Stopped</string>
+    <string name="health_ready">Ready</string>
+    <string name="health_restarted">Restored previous session</string>
+    <string name="health_pending">Restart pending</string>
+    <string name="health_on">On</string>
+    <string name="health_disabled">Off</string>
+    <string name="health_exempt">Exempt</string>
+    <string name="health_unavailable">Unavailable</string>
+    <string name="health_checked">Checked at %1$s</string>
+    <string name="health_battery_hint">Android may limit background activity. If protection stops unexpectedly, review battery settings.</string>
+    <string name="health_routes_hint">Checks use local VPN status and configuration. No traffic is sent to test connectivity.</string>
+    <string name="health_unknown">—</string>
+    <string name="health_checking">Checking…</string>
+    <string name="health_applied_to">Applied · %1$s</string>
+    <string name="health_read_error">Could not read firewall status. Run diagnostics again.</string>
+</resources>

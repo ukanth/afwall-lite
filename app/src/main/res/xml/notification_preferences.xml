@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        android:key="notify_blocks"
+        android:title="@string/pref_notify_blocks_title"
+        android:summary="@string/pref_notify_blocks_summary"
+        android:defaultValue="true" />
+
+    <SwitchPreferenceCompat
+        android:key="individual_block_alerts"
+        android:dependency="notify_blocks"
+        android:title="@string/block_individual"
+        android:summary="@string/block_individual_summary"
+        android:defaultValue="false" />
+
+    <SwitchPreferenceCompat
+        android:key="notify_alerts"
+        android:title="@string/pref_notify_alerts_title"
+        android:summary="@string/pref_notify_alerts_summary"
+        android:defaultValue="true" />
+
+</PreferenceScreen>

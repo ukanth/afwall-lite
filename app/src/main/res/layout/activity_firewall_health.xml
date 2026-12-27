@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/health_toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary" android:theme="@style/ToolbarTheme"
+        app:title="@string/health_title" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingBottom="16dp">
+            <LinearLayout android:id="@+id/health_banner"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/colorPrimary" android:padding="20dp" android:orientation="vertical">
+                <TextView android:id="@+id/health_state" style="@style/StatsCardTitle"
+                    android:textColor="@android:color/white" android:textSize="24sp" />
+                <TextView android:id="@+id/health_status" style="@style/StatsCardTitle"
+                    android:textColor="@android:color/white" android:textStyle="normal" android:layout_marginTop="6dp" />
+                <TextView android:id="@+id/health_hint" style="@style/StatsTotalLabel"
+                    android:textColor="@android:color/white" android:textSize="14sp" android:layout_marginTop="6dp" />
+            </LinearLayout>
+
+            <androidx.cardview.widget.CardView style="@style/StatsCard">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:padding="16dp" android:orientation="vertical">
+                    <TextView style="@style/StatsCardTitle" android:text="@string/health_counts" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp" android:orientation="horizontal">
+                        <LinearLayout style="@style/StatsTotalColumn">
+                            <TextView android:id="@+id/health_allowed" style="@style/StatsTotalValue"
+                                android:textColor="?android:attr/textColorPrimary" />
+                            <TextView style="@style/StatsTotalLabel" android:text="@string/health_allowed" />
+                        </LinearLayout>
+                        <LinearLayout style="@style/StatsTotalColumn">
+                            <TextView android:id="@+id/health_blocked" style="@style/StatsTotalValue"
+                                android:textColor="?android:attr/textColorPrimary" />
+                            <TextView style="@style/StatsTotalLabel" android:text="@string/health_blocked" />
+                        </LinearLayout>
+                        <LinearLayout style="@style/StatsTotalColumn">
+                            <TextView android:id="@+id/health_temporary" style="@style/StatsTotalValue"
+                                android:textColor="?android:attr/textColorPrimary" />
+                            <TextView style="@style/StatsTotalLabel" android:text="@string/health_temporary" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView style="@style/StatsTotalLabel" android:layout_marginTop="12dp"
+                        android:text="@string/health_counts_note" />
+                    <Button android:id="@+id/health_today" style="?attr/borderlessButtonStyle"
+                        android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView style="@style/StatsCard">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:padding="16dp" android:orientation="vertical">
+                    <TextView style="@style/StatsCardTitle" android:text="@string/health_checks" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/health_vpn" />
+                        <TextView android:id="@+id/health_vpn" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/health_reader" />
+                        <TextView android:id="@+id/health_reader" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/health_routes" />
+                        <TextView android:id="@+id/health_routes" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/health_permission" />
+                        <TextView android:id="@+id/health_permission" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/health_rules" />
+                        <TextView android:id="@+id/health_rules" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/health_recovery" />
+                        <TextView android:id="@+id/health_recovery" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <TextView style="@style/StatsTotalLabel" android:layout_marginTop="14dp"
+                        android:text="@string/health_routes_hint" />
+                    <Button android:id="@+id/health_run" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                        android:text="@string/health_run" />
+                    <TextView android:id="@+id/health_checked" style="@style/StatsTotalLabel"
+                        android:layout_gravity="center_horizontal" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView style="@style/StatsCard">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:padding="16dp" android:orientation="vertical">
+                    <TextView style="@style/StatsCardTitle" android:text="@string/health_system" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/health_battery" />
+                        <TextView android:id="@+id/health_battery" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:layout_marginTop="12dp">
+                        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                            android:text="@string/pref_start_on_boot_title" />
+                        <TextView android:id="@+id/health_boot" android:layout_width="0dp" android:layout_weight="1"
+                            android:layout_height="wrap_content" android:gravity="end" android:textStyle="bold"
+                            android:textColor="?android:attr/textColorPrimary" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/health_battery_hint" style="@style/StatsTotalLabel"
+                        android:layout_marginTop="12dp" android:text="@string/health_battery_hint" />
+                    <Button android:id="@+id/health_battery_link" style="?attr/borderlessButtonStyle"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="@string/health_battery_link" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

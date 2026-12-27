@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/stats_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:elevation="4dp"
+        android:theme="@style/ToolbarTheme"
+        app:title="@string/stats_title" />
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/stats_swipe_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:id="@+id/stats_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Totals -->
+                    <androidx.cardview.widget.CardView style="@style/StatsCard">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                style="@style/StatsCardTitle"
+                                android:text="@string/stats_blocked_attempts" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:orientation="horizontal">
+
+                                <LinearLayout style="@style/StatsTotalColumn">
+                                    <TextView android:id="@+id/stats_today" style="@style/StatsTotalValue" />
+                                    <TextView style="@style/StatsTotalLabel" android:text="@string/stats_today" />
+                                </LinearLayout>
+
+                                <LinearLayout style="@style/StatsTotalColumn">
+                                    <TextView android:id="@+id/stats_week" style="@style/StatsTotalValue" />
+                                    <TextView style="@style/StatsTotalLabel" android:text="@string/stats_last_7_days" />
+                                </LinearLayout>
+
+                                <LinearLayout style="@style/StatsTotalColumn">
+                                    <TextView android:id="@+id/stats_all" style="@style/StatsTotalValue" />
+                                    <TextView android:id="@+id/stats_all_label" style="@style/StatsTotalLabel" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Last 24 hours -->
+                    <androidx.cardview.widget.CardView style="@style/StatsCard">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                style="@style/StatsCardTitle"
+                                android:text="@string/stats_last_24_hours" />
+
+                            <com.portgenix.lightwall.BarChartView
+                                android:id="@+id/stats_hourly_chart"
+                                android:layout_width="match_parent"
+                                android:layout_height="140dp"
+                                android:layout_marginTop="8dp" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Last 7 days -->
+                    <androidx.cardview.widget.CardView style="@style/StatsCard">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                style="@style/StatsCardTitle"
+                                android:text="@string/stats_last_7_days" />
+
+                            <com.portgenix.lightwall.BarChartView
+                                android:id="@+id/stats_daily_chart"
+                                android:layout_width="match_parent"
+                                android:layout_height="140dp"
+                                android:layout_marginTop="8dp" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Top apps -->
+                    <androidx.cardview.widget.CardView style="@style/StatsCard">
+                        <LinearLayout
+                            android:id="@+id/stats_top_apps"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                style="@style/StatsCardTitle"
+                                android:text="@string/stats_top_apps" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- By network -->
+                    <androidx.cardview.widget.CardView style="@style/StatsCard">
+                        <LinearLayout
+                            android:id="@+id/stats_by_network"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                style="@style/StatsCardTitle"
+                                android:text="@string/stats_by_network" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- By protocol -->
+                    <androidx.cardview.widget.CardView style="@style/StatsCard">
+                        <LinearLayout
+                            android:id="@+id/stats_by_protocol"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                style="@style/StatsCardTitle"
+                                android:text="@string/stats_by_protocol" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:paddingTop="4dp"
+                        android:text="@string/stats_footnote"
+                        android:textColor="?android:attr/textColorSecondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <TextView
+                android:id="@+id/stats_empty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:padding="24dp"
+                android:text="@string/log_empty_none"
+                android:textColor="?android:attr/textColorPrimary"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </FrameLayout>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

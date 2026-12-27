@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<preference-headers xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <header
+        android:fragment="com.portgenix.lightwall.preferences.UIPreferenceFragment"
+        android:title="@string/pref_header_ui_title"
+        android:summary="@string/pref_header_ui_summary" />
+
+    <header
+        android:fragment="com.portgenix.lightwall.preferences.RulesPreferenceFragment"
+        android:title="@string/pref_header_rules_title"
+        android:summary="@string/pref_header_rules_summary" />
+
+    <header
+        android:fragment="com.portgenix.lightwall.preferences.NotificationPreferenceFragment"
+        android:title="@string/pref_header_notifications_title"
+        android:summary="@string/pref_header_notifications_summary" />
+
+    <header
+        android:fragment="com.portgenix.lightwall.preferences.SystemPreferenceFragment"
+        android:title="@string/pref_header_system_title"
+        android:summary="@string/pref_header_system_summary" />
+
+</preference-headers>

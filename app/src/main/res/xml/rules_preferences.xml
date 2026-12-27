@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        android:key="switch_lan"
+        android:title="@string/pref_enable_lan_title"
+        android:summary="@string/pref_enable_lan_summary"
+        android:defaultValue="false" />
+
+    <SwitchPreferenceCompat
+        android:key="switch_roam"
+        android:title="@string/pref_enable_roaming_title"
+        android:summary="@string/pref_enable_roaming_summary"
+        android:defaultValue="false" />
+
+    <ListPreference
+        android:key="dns_mode"
+        android:title="@string/pref_dns_title"
+        android:entries="@array/dns_mode_entries"
+        android:entryValues="@array/dns_mode_values"
+        android:defaultValue="network" />
+
+    <EditTextPreference
+        android:key="dns_custom"
+        android:title="@string/pref_dns_custom_title"
+        android:dialogMessage="@string/pref_dns_custom_message" />
+
+    <ListPreference
+        android:key="log_retention_days"
+        android:title="@string/pref_log_retention_title"
+        android:entries="@array/log_retention_entries"
+        android:entryValues="@array/log_retention_values"
+        android:defaultValue="7"
+        app:useSimpleSummaryProvider="true" />
+
+    <PreferenceCategory android:title="@string/pref_profiles_category">
+
+        <SwitchPreferenceCompat
+            android:key="profiles_enabled"
+            android:title="@string/pref_profiles_enabled_title"
+            android:summary="@string/pref_profiles_enabled_summary"
+            android:defaultValue="false" />
+
+        <Preference
+            android:key="manage_profiles"
+            android:dependency="profiles_enabled"
+            android:title="@string/profiles_manage" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

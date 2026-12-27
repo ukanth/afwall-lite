@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- UI Preferences Category -->
+    <PreferenceCategory
+        android:title="@string/pref_category_ui"
+        android:key="ui_category">
+
+        <ListPreference
+            android:key="app_theme"
+            android:title="@string/pref_theme_title"
+            android:summary="%s"
+            android:entries="@array/theme_entries"
+            android:entryValues="@array/theme_values"
+            android:defaultValue="system"
+            android:dialogTitle="@string/pref_theme_dialog" />
+
+        <SwitchPreferenceCompat
+            android:key="show_uid"
+            android:title="@string/pref_show_uid_title"
+            android:summary="@string/pref_show_uid_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="show_system_apps"
+            android:title="@string/pref_show_system_apps_title"
+            android:summary="@string/pref_show_system_apps_summary"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <!-- Rules/Firewall Preferences Category -->
+    <PreferenceCategory
+        android:title="@string/pref_category_rules"
+        android:key="firewall_category">
+
+        <SwitchPreferenceCompat
+            android:key="switch_lan"
+            android:title="@string/pref_enable_lan_title"
+            android:summary="@string/pref_enable_lan_summary"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="switch_roam"
+            android:title="@string/pref_enable_roaming_title"
+            android:summary="@string/pref_enable_roaming_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <!-- Notification Preferences Category -->
+    <PreferenceCategory
+        android:title="@string/pref_category_notifications"
+        android:key="notification_category">
+
+        <SwitchPreferenceCompat
+            android:key="notify_blocks"
+            android:title="@string/pref_notify_blocks_title"
+            android:summary="@string/pref_notify_blocks_summary"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+        android:key="individual_block_alerts"
+        android:dependency="notify_blocks"
+        android:title="@string/block_individual"
+        android:summary="@string/block_individual_summary"
+        android:defaultValue="false" />
+
+    <SwitchPreferenceCompat
+            android:key="notify_alerts"
+            android:title="@string/pref_notify_alerts_title"
+            android:summary="@string/pref_notify_alerts_summary"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <!-- System Preferences Category -->
+    <PreferenceCategory
+        android:title="@string/pref_category_system"
+        android:key="system_category">
+
+        <SwitchPreferenceCompat
+            android:key="start_on_boot"
+            android:title="@string/pref_start_on_boot_title"
+            android:summary="@string/pref_start_on_boot_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <!-- About Category -->
+    <PreferenceCategory
+        android:title="@string/pref_category_about"
+        android:key="about_category">
+
+        <Preference
+            android:key="about"
+            android:title="@string/pref_about_app_title"
+            android:summary="@string/pref_about_app_summary"
+            android:selectable="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

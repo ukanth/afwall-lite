@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/bulk_temporary"
+        android:title="@string/temporary_access"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/bulk_allow"
+        android:icon="@drawable/ic_allowlist"
+        android:title="@string/allow_all_networks"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/bulk_block"
+        android:icon="@drawable/ic_block"
+        android:title="@string/block_all_networks"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/bulk_select_all"
+        android:title="@string/bulk_select_all"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/bulk_details"
+        android:title="@string/bulk_details"
+        app:showAsAction="never" />
+</menu>

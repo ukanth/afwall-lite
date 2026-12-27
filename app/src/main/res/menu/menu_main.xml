@@ -1,0 +1,106 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/menu_search"
+        app:showAsAction="always|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+
+    <item
+        android:id="@+id/menu_mode"
+        android:icon="@drawable/ic_allowlist"
+        android:title="@string/menu_mode"
+        app:showAsAction="always">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/mode_allowlist"
+                    android:icon="@drawable/ic_allowlist"
+                    android:checked="true"
+                    android:title="@string/allowlist"
+                    app:showAsAction="always" />
+                <item
+                    android:id="@+id/mode_denylist"
+                    android:icon="@drawable/ic_denylist"
+                    android:title="@string/denylist"
+                    app:showAsAction="always" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menu_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/menu_sort"
+        app:showAsAction="always">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/sort_default"
+                    android:checked="true"
+                    android:title="@string/sort_default"
+                    app:showAsAction="always" />
+                <item
+                    android:id="@+id/sort_lastupdate"
+                    android:title="@string/sort_last_updated"
+                    app:showAsAction="always" />
+                <item
+                    android:id="@+id/sort_uid"
+                    android:title="@string/sort_uid"
+                    app:showAsAction="always" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menu_list_item"
+        android:icon="@drawable/ic_menu_more"
+        android:title="@string/menu_more"
+        app:showAsAction="always">
+        <menu>
+            <item
+                android:id="@+id/menu_toggle"
+                android:title="@string/enable_firewall"
+                app:showAsAction="always|withText" />
+            <item
+                android:id="@+id/menu_refresh"
+                android:title="@string/menu_refresh"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menu_log"
+                android:title="@string/menu_show_logs"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menu_health"
+                android:title="@string/health_title"
+                app:showAsAction="never" />
+            <item
+                android:id="@+id/menu_statistics"
+                android:title="@string/menu_statistics"
+                app:showAsAction="never" />
+            <item
+                android:id="@+id/menu_export_rules"
+                android:title="@string/menu_export_rules"
+                app:showAsAction="never" />
+            <item
+                android:id="@+id/menu_import_rules"
+                android:title="@string/menu_import_rules"
+                app:showAsAction="never" />
+            <item
+                android:id="@+id/menu_preference"
+                android:title="@string/menu_settings"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menu_help"
+                android:title="@string/menu_help"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/menu_exit"
+                android:title="@string/menu_exit"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+
+</menu>

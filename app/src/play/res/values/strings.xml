@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="donate_title">Donate</string>
+    <string name="donate_preference_summary">Optionally support development</string>
+    <string name="donate_description">Donations are optional. All features are available to everyone, whether or not you donate.</string>
+    <string name="donate_loading">Loading donation options from Google Play…</string>
+    <string name="donate_select">Choose a one-time donation:</string>
+    <string name="donate_unavailable">Some donation options are unavailable. Check your Google Play connection and try again.</string>
+    <string name="donate_option">%1$s — %2$s</string>
+    <string name="donate_retry">Retry</string>
+    <string name="donate_pending">Your donation is pending payment confirmation from Google Play.</string>
+    <string name="donate_thanks">Thank you for supporting development!</string>
+    <string name="donate_processing_retry">Your donation could not be processed yet. Open the app again to retry.</string>
+    <string-array name="donation_tiers">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>Extra large</item>
+    </string-array>
+</resources>
