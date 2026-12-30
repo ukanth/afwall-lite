@@ -26,9 +26,6 @@
         <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14.Material</item>
     </style>
 
-    <!-- Legacy theme name for compatibility -->
-    <style name="Theme.App" parent="AppTheme"/>
-    
     <!-- Toolbar theme with white text -->
     <style name="ToolbarTheme" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar">
         <item name="android:textColorPrimary">@color/white</item>

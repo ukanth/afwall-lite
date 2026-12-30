@@ -1,12 +1,5 @@
 <resources>
     <string name="app_name">AFWall+ Lite</string>
-    <string name="wifi">Wi-Fi</string>
-    <string name="data">Data</string>
-    <string name="save">Save</string>
-    <string name="vpn">VPN</string>
-    <string name="lan">LAN</string>
-    <string name="roaming">Roaming</string>
-    <string name="roam">Roam</string>
     <string name="app_icon">App Icon</string>
     <string name="view_details">View Details</string>
     
@@ -20,7 +13,6 @@
     <string name="firewall_enabled">Firewall enabled</string>
     <string name="notification_permission_granted">Notification permission granted</string>
     <string name="notification_permission_denied">Notification permission denied - notifications will not be shown</string>
-    <string name="help_about">Help &amp; About</string>
     <string name="sorted_by">Sorted by: %s</string>
     
     <!-- Menu items -->
@@ -35,8 +27,6 @@
     <string name="menu_exit">Exit</string>
     <string name="disable_firewall">Disable Firewall</string>
     <string name="enable_firewall">Enable Firewall</string>
-    <string name="mode_allowlist">Mode: Allowlist</string>
-    <string name="mode_denylist">Mode: Denylist</string>
     <string name="search_apps">Search apps...</string>
     
     <!-- Sort types -->
@@ -120,7 +110,6 @@
     <string name="vpn_channel_description">Firewall protection is active</string>
     <string name="vpn_notification_title">AFWall+ Lite Active</string>
     <string name="vpn_notification_text">Protecting your device \u2014 Tap to manage</string>
-    <string name="vpn_notif_stats">Protected \u2014 %d connections blocked</string>
     <string name="vpn_notification_stop">Stop</string>
     <string name="vpn_session_name">AFWall VPN Firewall</string>
     
@@ -137,11 +126,7 @@
     <string name="notif_suspicious_activity_title">Suspicious Activity Detected</string>
     <string name="notif_suspicious_activity_text">Suspicious activity detected:\n\nApp: %1$s\n%2$s</string>
     <string name="notif_firewall_summary_title">Firewall Summary</string>
-    <string name="notif_block_count_summary">%d connections blocked</string>
-    <string name="notif_block_more">+%d more</string>
     <string name="notif_block_summary_text">%1$d connections blocked in last %2$d minutes</string>
-    <string name="notif_action_allow">Allow %s</string>
-    <string name="notif_action_view_logs">View Logs</string>
     <string name="notif_app_allowed">%s allowed on all networks</string>
     <string name="notif_app_denied">%s blocked on all networks</string>
 
@@ -153,7 +138,6 @@
     <string name="notif_new_app_deny">Block</string>
     <string name="notif_firewall_active">Firewall Active</string>
     <string name="notif_firewall_stopped">Firewall Stopped</string>
-    <string name="notif_firewall_active_text">Your device is now protected</string>
     <string name="notif_firewall_stopped_text">Network filtering has stopped</string>
     <string name="notif_firewall_setup_title">Firewall Requires Setup</string>
     <string name="notif_firewall_setup_text">Tap to grant VPN permission and enable start on boot</string>
@@ -174,7 +158,6 @@
     <string name="connection_details">Connection Details</string>
 
     <!-- Status Bar -->
-    <string name="status_active">Active</string>
     <string name="status_off">Firewall Off</string>
     <string name="status_active_network">Active \u00B7 %s</string>
     <string name="status_mode_allowlist">Allowlist</string>
@@ -207,11 +190,6 @@
     <string name="no_apps_hint">Try a different filter or search term</string>
     <string name="loading_apps">Loading apps…</string>
     <string name="loading_apps_progress">Loading apps %1$d / %2$d</string>
-
-    <!-- Popup menu -->
-    <string name="select_column_action">Select action on column</string>
-    <string name="check_all">Check All</string>
-    <string name="uncheck_all">Uncheck All</string>
 
     <!-- Log viewer -->
     <string name="log_viewer_title">Firewall Logs</string>
@@ -337,7 +315,6 @@
     <string name="uid_name_unknown_format">Unknown (UID %d)</string>
     <string name="uid_name_unknown_icmp">ICMP (app unknown)</string>
     <string name="uid_name_unknown">Unknown</string>
-    <string name="protocol_unknown_format">Protocol %d</string>
 
     <!-- Boot error -->
     <string name="boot_start_failed_reason">Failed to start on boot: %s</string>

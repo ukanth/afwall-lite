@@ -5,55 +5,17 @@
 
     <!-- Light Theme Colors (Material Design 3) -->
     <color name="primaryLight">#1494b9</color>
-    <color name="primaryLightVariant">#7ccae1</color>
     <color name="secondaryLight">#FDD835</color>
-    <color name="secondaryLightVariant">#FBC02D</color>
     <color name="backgroundLight">#FAFAFA</color>
     <color name="surfaceLight">#FFFFFF</color>
     <color name="errorLight">#B00020</color>
 
     <!-- Dark Theme Colors (Material Design 3) -->
     <color name="primaryDark">#1494b9</color>
-    <color name="primaryDarkVariant">#7ccae1</color>
     <color name="secondaryDark">#FFEB3B</color>
-    <color name="secondaryDarkVariant">#FDD835</color>
     <color name="backgroundDark">#121212</color>
     <color name="surfaceDark">#1E1E1E</color>
     <color name="errorDark">#CF6679</color>
-
-    <!-- Legacy colors for backward compatibility -->
-    <color name="primary">#1494b9</color>
-    <color name="primary_dark">#1494b9</color>
-    <color name="primary_light">#7ccae1</color>
-    
-    <color name="accent_light">#FFD54F</color>
-    <color name="accent_dark">#ffd740</color>
-    <color name="accent_black">#fddf6c</color>
-
-    <color name="light_bg">#FAFAFA</color>
-    <color name="dark_bg">#121212</color>
-    <color name="dark_surface">#1E1E1E</color>
-
-    <color name="text_primary_light">#DE000000</color>
-    <color name="text_secondary_light">#99000000</color>
-    
-    <color name="text_primary_dark">#FFFFFFFF</color>
-    <color name="text_secondary_dark">#B3FFFFFF</color>
-
-    <color name="checkbox">#ffd740</color>
-    <color name="list_checkbox">#a4a4a4</color>
-    <color name="textPrimary">#f5f5f5</color>
-    <color name="textPrimaryDark">#95aab4</color>
-    <color name="errorText">#ff7878</color>
-    <color name="primary_icon">#ffffffff</color>
-    <color name="primary_icon_dark">#ff313131</color>
-    <color name="divider_dark">#555555</color>
-
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#259b24</color>
-    <color name="purple_700">#0a7e07</color>
-    <color name="teal_200">#ffd740</color>
-    <color name="teal_700">#FF018786</color>
 
     <!-- Status bar colors -->
     <color name="status_active_bg">#1B5E20</color>
